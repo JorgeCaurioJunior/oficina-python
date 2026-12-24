@@ -31,6 +31,7 @@ Aqui há dois tipos de caixa. As de **texto**, como esta, são para você ler. A
 | Abrir em outro dia | No mesmo computador, entre no mesmo endereço e clique no mesmo botão |
 | Baixar uma cópia | Clique em **File**, no alto da tela, e depois em **Download** |
 | Voltar para a tela dos botões | Salve e clique na seta de voltar do navegador |
+| Ter o código original de volta | Siga os passos que estão no fim desta página |
 
 Se você clicar duas vezes num texto e ele ficar com cara diferente, aperte **Shift + Enter** nele. Ele volta ao normal."""),
     ("md", """## Primeiro teste
@@ -63,6 +64,112 @@ Você não estragou nada. O Python só está avisando que não entendeu uma orde
 - `ValueError`: a calculadora pediu um número inteiro, e foi digitada outra coisa.
 
 Arrume e rode de novo. Se a página travar, feche a aba e abra outra vez."""),
+    ("md", """## Errei, salvei e quero o original de volta
+
+Pode mexer sem medo, porque sempre dá para voltar ao começo:
+
+1. Clique na seta de voltar do navegador, até chegar à tela dos botões.
+2. Clique em **Meus arquivos**.
+3. Ache esta calculadora na lista e marque o **quadradinho** ao lado do nome dela. Confira se só ela está marcada.
+4. Clique no botão vermelho **Excluir**, que aparece no alto da lista, e confirme.
+5. Volte para a tela dos botões e abra a calculadora de novo. Ela estará como no primeiro dia.
+
+**Atenção:** isso apaga o que você escreveu nesta calculadora. Se quiser guardar, baixe uma cópia antes, em **File** e depois **Download**. As outras calculadoras continuam como estão."""),
+    ("md", """## Ficou com dúvida?
+
+Tente resolver nesta ordem:
+
+1. Leia de novo, devagar, a parte em que você parou.
+2. Confira se você rodou todas as caixas de cima, na ordem.
+3. Se apareceu um erro, leia a última linha dele e procure o nome na lista de erros.
+4. Mude **uma coisa só** de cada vez, rode e veja o que acontece.
+
+Se ainda não der certo, chame quem está ensinando você e conte três coisas: o que você queria fazer, o que escreveu e o que apareceu na tela."""),
+]
+
+OPERACOES = [
+    ("md", """# Calculadora das quatro operações
+
+Aqui o computador soma, subtrai, multiplica e divide. É a melhor calculadora para começar."""),
+    *ABERTURA,
+    ("md", """## 1. O Python faz contas
+
+Antes de rodar, faça as quatro contas de cabeça."""),
+    ("code", """print(7 + 5)
+print(7 - 5)
+print(7 * 5)
+print(7 / 5)"""),
+    ("md", """**Lendo o código:**
+
+- `+` soma, e `-` subtrai.
+- `*` multiplica. O asterisco fica na tecla do 8: segure **Shift** e aperte **8**.
+- `/` divide.
+- Sem aspas, o `print` faz a conta e mostra o resultado.
+
+O Python usa **ponto** no lugar da vírgula. Por isso 1,4 aparece como `1.4`.
+
+**Experimente:** troque a primeira linha por `print("7 + 5")`, com as aspas, e rode de novo. O que mudou?"""),
+    ("md", """## 2. A divisão que sobra
+
+São 17 balas para 5 crianças. Cada uma recebe a mesma quantidade, e nenhuma bala pode ser cortada. Quantas balas cada criança recebe? Quantas sobram?"""),
+    ("code", """balas = 17
+criancas = 5
+
+print("Cada uma recebe", balas // criancas)
+print("Sobram", balas % criancas)"""),
+    ("md", """**Lendo o código:**
+
+- `balas = 17` guarda o número 17 com o nome `balas`. O nome pode ser quase qualquer palavra, sem espaço no meio.
+- `//` divide e fica só com a parte inteira.
+- `%` dá o **resto**, que é o que sobra da divisão. Ele vai aparecer de novo nas calculadoras de MMC e de MDC.
+
+**Confira a conta:** 3 balas para cada uma das 5 crianças são 15. Com as 2 que sobraram, são 17.
+
+**Experimente:** troque 17 por 20 e rode de novo. Quantas sobram agora?"""),
+    ("md", """## 3. A calculadora pronta
+
+Rode a caixa. Ela faz três perguntas, uma de cada vez: o primeiro número, a operação e o segundo número. Responda cada uma e aperte **Enter**.
+
+Na operação, digite só o sinal: `+`, `-`, `*` ou `/`.
+
+Para fazer outra conta, rode a caixa de novo."""),
+    ("code", """x = int(input("Primeiro número: "))
+operacao = input("Operação (+ - * /): ")
+y = int(input("Segundo número: "))
+
+if operacao == "+":
+    print(x, "+", y, "=", x + y)
+elif operacao == "-":
+    print(x, "-", y, "=", x - y)
+elif operacao == "*":
+    print(x, "*", y, "=", x * y)
+elif operacao == "/" and y != 0:
+    print(x, "/", y, "=", x / y)
+elif operacao == "/":
+    print("Não existe divisão por zero.")
+else:
+    print("Não conheço essa operação.")"""),
+    ("md", """**Lendo o código:**
+
+- `input` faz uma pergunta e espera você digitar.
+- `int` transforma o que você digitou em número inteiro. A operação não tem `int`, porque é um sinal, e não um número.
+- `if` quer dizer **se**. `elif` quer dizer **senão, se**. `else` quer dizer **senão**.
+- Um sinal `=` guarda. Dois sinais `==` perguntam se é igual.
+- `!=` quer dizer **diferente de**, e `and` quer dizer **e**.
+
+O computador lê de cima para baixo e obedece só ao primeiro caso que for verdade.
+
+Na divisão com `/`, o resultado sempre vem com ponto. Por isso 10 dividido por 2 aparece como `5.0`, que é o mesmo que 5."""),
+    ("md", """## 4. Agora é com você
+
+1. Faça no papel 348 + 275, 500 - 163, 24 × 15 e 144 ÷ 12. Depois confira na calculadora.
+2. Quanto dá 2 + 3 × 4? E (2 + 3) × 4? Responda primeiro no papel. Depois escreva as duas contas na caixa abaixo, cada uma dentro de um `print`, e rode.
+3. São 40 lápis para guardar em 6 caixas, com a mesma quantidade em cada uma. Escreva um programa que mostre quantos lápis vão em cada caixa e quantos sobram.
+
+Terminou? Salve com **Ctrl + S**."""),
+    ("code", """# Escreva seu código aqui
+"""),
+    *FECHO,
 ]
 
 MMC = [
@@ -318,6 +425,7 @@ Terminou? Salve com **Ctrl + S**."""),
 ]
 
 CADERNOS = {
+    "calculadora_operacoes.ipynb": OPERACOES,
     "calculadora_mmc.ipynb": MMC,
     "calculadora_mdc.ipynb": MDC,
     "calculadora_fracao.ipynb": FRACAO,

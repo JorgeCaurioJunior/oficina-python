@@ -11,13 +11,17 @@
   h1 { margin: 0 0 8px; color: #002855; font-size: 40px; line-height: 1.15; }
   h2 { margin: 48px 0 8px; color: #002855; font-size: 22px; }
   p { margin: 0 0 16px; max-width: 62ch; }
-  .lista { display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 16px; margin-top: 32px; }
-  .lista a { display: block; padding: 24px; background: #002855; color: #fff; text-decoration: none; border-radius: 8px; }
+  .lista { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 32px; }
+  main .lista a { display: block; padding: 24px; background: #002855; color: #fff; text-decoration: none; border-radius: 8px; }
   .lista a:hover { background: #0a3d78; }
   .lista a:focus-visible { outline: 4px solid #b48c28; outline-offset: 3px; }
   .lista strong { display: block; font-size: 26px; line-height: 1.2; margin-bottom: 6px; }
   ol { margin: 0; padding-left: 24px; max-width: 62ch; }
   li { margin-bottom: 8px; }
+  main a { color: #002855; }
+  .arquivos { margin-top: 20px; }
+  ol + p { margin-top: 16px; }
+  @media (max-width: 560px) { .lista { grid-template-columns: 1fr; } }
   kbd { padding: 1px 7px; border: 1px solid #a99f86; border-radius: 4px; background: #fff; font: inherit; font-size: 16px; }
 </style>
 </head>
@@ -27,19 +31,40 @@
   <p>Escolha uma calculadora. Você pode usar, abrir por dentro e mudar o código.</p>
 
   <div class="lista">
+    <a href="python/notebooks/index.html?path=calculadora_operacoes.ipynb"><strong>Quatro operações</strong>Soma, subtração, multiplicação e divisão</a>
     <a href="python/notebooks/index.html?path=calculadora_mmc.ipynb"><strong>MMC</strong>O primeiro número que aparece nas duas tabuadas</a>
     <a href="python/notebooks/index.html?path=calculadora_mdc.ipynb"><strong>MDC</strong>O maior número que divide os dois</a>
     <a href="python/notebooks/index.html?path=calculadora_fracao.ipynb"><strong>Fração</strong>Soma duas frações e mostra o caminho</a>
   </div>
+  <p class="arquivos"><a href="python/tree/index.html">Meus arquivos</a></p>
 
   <h2>Primeira vez aqui?</h2>
-  <p>Comece pelo MMC. Cada calculadora abre com as instruções: como rodar, como mudar os números, como salvar e o que fazer se aparecer um erro. É só ler de cima para baixo e ir fazendo.</p>
+  <p>Comece pelas quatro operações e siga a ordem dos botões. Cada calculadora abre com as instruções: como rodar, como mudar os números, como salvar e o que fazer se aparecer um erro. Leia com calma, de cima para baixo, e vá fazendo.</p>
 
   <h2>Para salvar e abrir de novo</h2>
   <ol>
     <li>Dentro da calculadora, segure <kbd>Ctrl</kbd> e aperte <kbd>S</kbd>.</li>
     <li>Em outro dia, volte a esta página, no mesmo computador, e clique no mesmo botão. Seu trabalho estará lá.</li>
   </ol>
+  <p>O que você muda fica só neste computador. Não altera o dos outros, e o original não se perde.</p>
+
+  <h2>Errei, salvei e quero o original de volta</h2>
+  <ol>
+    <li>Clique em <a href="python/tree/index.html">Meus arquivos</a>.</li>
+    <li>Ache a calculadora na lista e marque o quadradinho ao lado do nome dela. Confira se só ela está marcada.</li>
+    <li>Clique no botão vermelho <strong>Excluir</strong>, que aparece no alto da lista, e confirme.</li>
+    <li>Volte a esta página e abra a calculadora de novo. Ela estará como no primeiro dia.</li>
+  </ol>
+  <p>Isso apaga o que você escreveu naquela calculadora. Se quiser guardar, abra a calculadora antes, clique em File e depois em Download.</p>
+
+  <h2>Ficou com dúvida?</h2>
+  <ol>
+    <li>Leia de novo, devagar, a parte em que você parou.</li>
+    <li>Confira se rodou todas as caixas de cima, na ordem.</li>
+    <li>Se apareceu um erro, leia a última linha dele e procure na lista de erros, no fim da calculadora.</li>
+    <li>Mude uma coisa só de cada vez e rode de novo.</li>
+  </ol>
+  <p>Se ainda não der certo, chame quem está ensinando você e conte o que queria fazer, o que escreveu e o que apareceu na tela.</p>
 </main>
 </body>
 </html>
