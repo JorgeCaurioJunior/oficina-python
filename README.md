@@ -5,6 +5,7 @@ Calculadoras de matemática em Python que rodam direto no navegador, sem instala
 **Abrir:** https://jorgecauriojunior.github.io/oficina-python/
 
 - **MMC:** compara as tabuadas e acha o menor múltiplo comum.
+- **MDC:** compara os divisores e acha o maior que os dois números têm em comum.
 - **Fração:** soma duas frações, mostra cada passo e simplifica.
 
 ## Pastas
