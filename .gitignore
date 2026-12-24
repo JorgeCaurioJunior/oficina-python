@@ -1,0 +1,4 @@
+codigo/venv/
+codigo/base/static/
+__pycache__/
+.ipynb_checkpoints/

@@ -1,0 +1,43 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-24T15:23:11.266015Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-24T15:21:37.583561Z",
+      "mimetype": null,
+      "name": "fracao.ipynb",
+      "path": "fracao.ipynb",
+      "size": 4187,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-24T15:23:11.266015Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-24T15:21:37.567792Z",
+      "mimetype": null,
+      "name": "mmc.ipynb",
+      "path": "mmc.ipynb",
+      "size": 3816,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-24T15:23:11.266015Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-24T15:23:11.266015Z",
+  "mimetype": null,
+  "name": "",
+  "path": "",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
